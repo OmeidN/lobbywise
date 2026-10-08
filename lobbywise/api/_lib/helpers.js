@@ -91,6 +91,7 @@ export async function saveRow(table, row) {
 export async function notifyTeam(subject, lines) {
   const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.NOTIFY_EMAIL || "lobbywiseinquire@gmail.com";
+  const from = process.env.NOTIFY_FROM || "Lobbywise <onboarding@resend.dev>";
 
   if (!apiKey || !to) {
     console.log(`[placeholder] would email team: ${subject}\n${lines.join("\n")}`);
