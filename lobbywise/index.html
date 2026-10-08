@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lobbywise | AI receptionists for local businesses</title>
+  <meta name="description" content="Lobbywise sets up AI receptionists that answer every call, book appointments, and text back missed leads, day or night. Built and managed for you.">
+  <meta property="og:title" content="Lobbywise | AI receptionists for local businesses">
+  <meta property="og:description" content="Every call answered. Every appointment booked. We build, train, and manage your AI receptionist.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="index.html" class="logo" aria-label="Lobbywise home">
+        <svg class="logo-mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5a2 2 0 0 1 2 2v1.1A9 9 0 0 1 25 17v4H7v-4a9 9 0 0 1 7-8.9V7a2 2 0 0 1 2-2Z" fill="currentColor"/><rect x="4" y="23" width="24" height="3" rx="1.5" fill="currentColor"/></svg>
+        <span>Lobbywise</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul id="nav-links" class="nav-links">
+          <li><a href="#features">What it handles</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a class="btn btn-small btn-brass" href="#contact">Book a demo</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Your front desk, answered on the first ring.</h1>
+          <p class="lede">Lobbywise builds and manages AI receptionists for local businesses. Yours picks up every call, books appointments into your calendar, and texts back the leads you'd otherwise miss, at 2&nbsp;pm or 2&nbsp;am.</p>
+          <div class="hero-actions">
+            <a class="btn btn-brass" href="#contact">Book a demo</a>
+          </div>
+          <ul class="hero-points">
+            <li>Live in about a week</li>
+            <li>No new phone system</li>
+            <li>We handle the setup</li>
+          </ul>
+        </div>
+
+        <div class="call-demo" aria-label="Sample AI receptionist call">
+          <div class="call-tabs" role="tablist" aria-label="Choose a business type">
+            <button role="tab" aria-selected="true" data-script="dental">Dental</button>
+            <button role="tab" aria-selected="false" data-script="plumbing">Plumbing</button>
+            <button role="tab" aria-selected="false" data-script="salon">Salon</button>
+            <button role="tab" aria-selected="false" data-script="law">Law firm</button>
+          </div>
+          <div class="call-card">
+            <div class="call-head">
+              <div class="caller">
+                <span class="caller-dot" aria-hidden="true"></span>
+                <div>
+                  <p class="caller-name" id="call-business">Brightside Dental</p>
+                  <p class="caller-meta">Incoming call · <span id="call-timer">0:00</span></p>
+                </div>
+              </div>
+              <div class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+            </div>
+            <ol class="transcript" id="transcript" aria-live="polite"></ol>
+            <div class="call-outcome" id="call-outcome" hidden></div>
+          </div>
+          <button class="replay" id="replay" type="button">Replay call</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROBLEM -->
+    <section class="problem">
+      <div class="wrap problem-grid">
+        <h2>Every unanswered call is a customer calling the next business on the list.</h2>
+        <div class="problem-copy">
+          <p>Most callers who reach voicemail don't leave a message. They hang up and try someone else. It happens during lunch, after hours, on weekends, and whenever your team is with a customer in front of them.</p>
+          <p>A Lobbywise receptionist covers those gaps. It answers in your business's name, knows your services and hours, and hands the call to a person when it should.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" id="features">
+      <div class="wrap">
+        <h2 class="section-title">What your receptionist handles</h2>
+        <div class="feature-list">
+          <article class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1Z"/></svg>
+            <h3>Answers every call</h3>
+            <p>Picks up instantly, 24/7, in a natural voice. No hold music, no phone trees.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2h-2V2h-2v2H9V2Zm-2 8h14v10H5Zm2 2v2h2v-2Zm4 0v2h2v-2Z"/></svg>
+            <h3>Books appointments</h3>
+            <p>Checks your real availability and puts the booking straight into your calendar.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H8l-4 4V6a2 2 0 0 1 2-2Zm3 5v2h10V9Zm0 4v2h6v-2Z"/></svg>
+            <h3>Texts back missed leads</h3>
+            <p>If a caller hangs up, they get a text within seconds so the conversation keeps going.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v2l-7 7v6l-4-2v-4L3 7Z"/></svg>
+            <h3>Qualifies callers</h3>
+            <p>Asks your intake questions and sorts serious buyers from tire-kickers.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4l6 6-6 6v-4H4V8h10Z"/></svg>
+            <h3>Transfers when it matters</h3>
+            <p>Emergencies and VIP callers go straight to the right person, with a summary.</p>
+          </article>
+          <article class="feature">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18H4Zm3 4v2h10V7Zm0 4v2h10v-2Zm0 4v2h6v-2Z"/></svg>
+            <h3>Sends you every summary</h3>
+            <p>Each call arrives as a short recap with the transcript, caller details, and next step.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW -->
+    <section class="how" id="how">
+      <div class="wrap">
+        <h2 class="section-title">From first call to live in about a week</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-num" aria-hidden="true">1</span>
+            <h3>Discovery call</h3>
+            <p>A 30-minute chat about your services, hours, booking rules, and the questions callers ask most.</p>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">2</span>
+            <h3>We build and train it</h3>
+            <p>We write the scripts, connect your calendar and CRM, and test it on dozens of real-world calls.</p>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">3</span>
+            <h3>You review and approve</h3>
+            <p>Call it yourself, suggest changes, and sign off once it sounds like your business.</p>
+          </li>
+          <li>
+            <span class="step-num" aria-hidden="true">4</span>
+            <h3>Go live, and we keep tuning</h3>
+            <p>Forward your line and you're on. Each month we review calls and improve how it handles them.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- INDUSTRIES -->
+    <section class="industries" id="industries">
+      <div class="wrap industries-grid">
+        <div>
+          <h2>Built for businesses that live on the phone</h2>
+          <p>Each receptionist is trained on your trade's vocabulary and your shop's way of doing things.</p>
+        </div>
+        <ul class="industry-list">
+          <li><strong>Dental and medical</strong><span>New patient intake, insurance questions, reschedules</span></li>
+          <li><strong>Home services</strong><span>HVAC, plumbing, electrical, roofing: dispatch and estimates</span></li>
+          <li><strong>Salons and spas</strong><span>Bookings by stylist and service, late-cancellation rules</span></li>
+          <li><strong>Legal</strong><span>Case intake, conflict screening, consultation booking</span></li>
+          <li><strong>Real estate</strong><span>Showing requests and buyer qualification</span></li>
+          <li><strong>Auto repair</strong><span>Service appointments and status calls</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- INTEGRATIONS -->
+    <section class="integrations">
+      <div class="wrap">
+        <p class="integrations-label">Connects with the tools you already use</p>
+        <ul class="integration-names">
+          <li>Google Calendar</li><li>Outlook</li><li>Calendly</li><li>HubSpot</li><li>GoHighLevel</li><li>Jobber</li><li>ServiceTitan</li><li>Zapier</li>
+        </ul>
+      </div>
+    </section>
+
+    <!--
+      RESULTS / TESTIMONIALS PLACEHOLDER
+      Add real client results and quotes here once you have them (with the client's permission).
+      Do not publish invented testimonials.
+    -->
+
+    <!-- PRICING -->
+    <section class="pricing" id="pricing">
+      <div class="wrap">
+        <h2 class="section-title">Simple monthly plans</h2>
+        <p class="section-sub">One-time setup, then a flat monthly price. No per-seat fees, cancel anytime.</p>
+        <div class="plans">
+          <article class="plan">
+            <h3>Starter</h3>
+            <p class="price"><span>$297</span>/mo</p>
+            <p class="plan-desc">For solo operators who miss calls while they work.</p>
+            <ul>
+              <li>Up to 300 minutes a month</li>
+              <li>Answering, FAQs, and message taking</li>
+              <li>Missed-call text back</li>
+              <li>Email call summaries</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact" data-plan="starter">Choose Starter</a>
+          </article>
+          <article class="plan plan-featured">
+            <p class="plan-flag">Most chosen</p>
+            <h3>Growth</h3>
+            <p class="price"><span>$497</span>/mo</p>
+            <p class="plan-desc">For busy shops that book appointments by phone.</p>
+            <ul>
+              <li>Up to 1,000 minutes a month</li>
+              <li>Calendar booking and rescheduling</li>
+              <li>CRM sync and lead qualification</li>
+              <li>Live transfers to your team</li>
+              <li>Monthly call review and tuning</li>
+            </ul>
+            <a class="btn btn-brass" href="#contact" data-plan="growth">Choose Growth</a>
+          </article>
+          <article class="plan">
+            <h3>Custom</h3>
+            <p class="price"><span>Let's talk</span></p>
+            <p class="plan-desc">For multi-location businesses and custom workflows.</p>
+            <ul>
+              <li>Unlimited locations and numbers</li>
+              <li>Custom integrations</li>
+              <li>Bilingual receptionists</li>
+              <li>Priority support</li>
+            </ul>
+            <a class="btn btn-ghost" href="#contact" data-plan="custom">Talk to us</a>
+          </article>
+        </div>
+        <p class="pricing-note">Setup starts at $499 and covers scripting, integrations, and testing.</p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq" id="faq">
+      <div class="wrap faq-grid">
+        <h2>Questions owners ask us</h2>
+        <div class="faq-list">
+          <details>
+            <summary>Will callers know they're talking to AI?</summary>
+            <p>The voice sounds natural, but we always set it up to be honest if a caller asks. Most callers care more about getting a quick answer and a booked appointment.</p>
+          </details>
+          <details>
+            <summary>Do I need to change my phone number?</summary>
+            <p>No. You keep your number and forward calls to your receptionist, either all the time, after hours, or only when nobody picks up.</p>
+          </details>
+          <details>
+            <summary>What happens when the AI can't answer something?</summary>
+            <p>It takes a detailed message or transfers the call to you, depending on the rules we set together. You get a summary either way.</p>
+          </details>
+          <details>
+            <summary>How long does setup take?</summary>
+            <p>Most businesses are live in five to seven business days after the discovery call.</p>
+          </details>
+          <details>
+            <summary>Is it secure for medical or legal calls?</summary>
+            <p>We configure each receptionist to collect only what's needed and store call data with encryption. For HIPAA-covered practices we use compliant providers and sign a BAA.</p>
+          </details>
+          <details>
+            <summary>Can I cancel?</summary>
+            <p>Yes. Plans are month to month. If you cancel, simply stop forwarding your calls.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div class="contact-copy">
+          <h2>Book a 20-minute demo</h2>
+          <p>We'll show you a receptionist set up for a business like yours and answer your questions. No pressure, no slides.</p>
+          <p class="contact-alt">Prefer email? <a href="mailto:lobbywiseinquire@gmail.com">lobbywiseinquire@gmail.com</a></p>
+        </div>
+        <form class="form" id="contact-form" data-endpoint="/api/contact" novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="ct-name">Your name</label>
+              <input id="ct-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="ct-business">Business name</label>
+              <input id="ct-business" name="business" type="text" autocomplete="organization" required>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="ct-email">Email</label>
+              <input id="ct-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="ct-phone">Phone <span class="optional">(optional)</span></label>
+              <input id="ct-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="ct-calls">Calls per week</label>
+              <select id="ct-calls" name="call_volume">
+                <option value="under-50">Under 50</option>
+                <option value="50-200">50 to 200</option>
+                <option value="200-plus">Over 200</option>
+                <option value="unsure">Not sure</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="ct-plan">Plan interest</label>
+              <select id="ct-plan" name="plan">
+                <option value="unsure">Not sure yet</option>
+                <option value="starter">Starter</option>
+                <option value="growth">Growth</option>
+                <option value="custom">Custom</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="ct-message">What should your receptionist handle?</label>
+            <textarea id="ct-message" name="message" rows="4"></textarea>
+          </div>
+          <!-- Honeypot field: bots fill it, humans never see it -->
+          <div class="hp" aria-hidden="true">
+            <label for="ct-website">Website</label>
+            <input id="ct-website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+          <button class="btn btn-brass" type="submit">Request my demo</button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <a href="index.html" class="logo logo-light">
+          <svg class="logo-mark" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><path d="M16 5a2 2 0 0 1 2 2v1.1A9 9 0 0 1 25 17v4H7v-4a9 9 0 0 1 7-8.9V7a2 2 0 0 1 2-2Z" fill="currentColor"/><rect x="4" y="23" width="24" height="3" rx="1.5" fill="currentColor"/></svg>
+          <span>Lobbywise</span>
+        </a>
+        <p class="footer-tag">AI receptionists, built and managed for local businesses.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="#features">What it handles</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Book a demo</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+      </ul>
+      <p class="copyright">© <span id="year">2026</span> Lobbywise. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>

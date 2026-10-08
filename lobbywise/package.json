@@ -1,0 +1,13 @@
+{
+  "name": "lobbywise-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lobbywise marketing site: static pages plus Vercel serverless functions in /api.",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
