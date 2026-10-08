@@ -1,6 +1,5 @@
 // POST /api/contact
-// Receives the "Book a demo" form, saves it to the `leads` table, and emails you.
-// Works as a placeholder (logs only) until the env vars in .env.example are set.
+// Receives the "Book a demo" form, saves it to the `leads` table, and emails NOTIFY_EMAIL.
 
 import { readJson, send, onlyPost, clean, isEmail, isPhone, saveRow, notifyTeam } from "./_lib/helpers.js";
 
@@ -32,7 +31,7 @@ export default async function handler(req, res) {
   try {
     await saveRow("leads", lead);
 
-    await notifyTeam(`New demo request: ${lead.business_name}`, [
+    const note = await notifyTeam(`New demo request: ${lead.business_name}`, [
       `Name: ${lead.name}`,
       `Business: ${lead.business_name}`,
       `Email: ${lead.email}`,
@@ -41,7 +40,16 @@ export default async function handler(req, res) {
       `Plan: ${lead.plan_interest}`,
       "",
       lead.message || "(no message)"
-    ]);
+    ], {
+      replyTo: lead.email,
+      origin: `https://${req.headers["x-forwarded-host"] || req.headers.host || "lobbywise.com"}`
+    });
+
+    if (!note.sent) {
+      return send(res, 500, {
+        error: note.error || "We couldn't send that. Please email lobbywiseinquire@gmail.com."
+      });
+    }
 
     // TODO (optional): push the lead to your CRM here, e.g. HubSpot or GoHighLevel.
     // await pushToCrm(lead);

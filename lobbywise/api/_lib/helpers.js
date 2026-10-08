@@ -84,25 +84,37 @@ export async function saveRow(table, row) {
 }
 
 /* -------------------------------------------------------------------------
-   EMAIL NOTIFICATION (placeholder)
-   Sends you an email for each new lead using Resend when RESEND_API_KEY and
-   NOTIFY_EMAIL are set. Swap for SendGrid, Postmark, etc. if you prefer.
+   EMAIL NOTIFICATION
+   Posts the lead straight to the inbox in NOTIFY_EMAIL (FormSubmit).
+   No API key. The first submission sends that inbox one activation email;
+   after it is confirmed, later submissions arrive as normal mail.
    ------------------------------------------------------------------------- */
-export async function notifyTeam(subject, lines) {
-  const apiKey = process.env.RESEND_API_KEY;
+export async function notifyTeam(subject, lines, options = {}) {
   const to = process.env.NOTIFY_EMAIL || "lobbywiseinquire@gmail.com";
-  const from = process.env.NOTIFY_FROM || "Lobbywise <onboarding@resend.dev>";
+  const origin = options.origin || "https://lobbywise.com";
 
-  if (!apiKey || !to) {
-    console.log(`[placeholder] would email team: ${subject}\n${lines.join("\n")}`);
-    return { placeholder: true };
-  }
-
-  const r = await fetch("https://api.resend.com/emails", {
+  const r = await fetch(`https://formsubmit.co/ajax/${encodeURIComponent(to)}`, {
     method: "POST",
-    headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from, to, subject, text: lines.join("\n") })
+    headers: {
+      "Content-Type": "application/json",
+      Accept: "application/json",
+      Origin: origin,
+      Referer: origin.endsWith("/") ? origin : `${origin}/`
+    },
+    body: JSON.stringify({
+      _subject: subject,
+      _template: "box",
+      _captcha: "false",
+      _replyto: options.replyTo || undefined,
+      message: lines.join("\n")
+    })
   });
-  if (!r.ok) console.error("Email notification failed:", r.status, await r.text());
-  return { sent: r.ok };
+
+  const body = await r.json().catch(() => ({}));
+  const sent = r.ok && String(body.success) !== "false";
+  if (!sent) {
+    console.error("Email notification failed:", r.status, body);
+    return { sent: false, error: body.message || "We couldn't send that notification." };
+  }
+  return { sent: true };
 }
